@@ -1,5 +1,5 @@
 """
-Aide au diagnostic de pneumonie sur radiographie thoracique.
+    title="🫁 Aide au diagnostic de pneumonie",
 Projet de Machine Learning (Bachelor 3) : Samna Na-Allah Abdoul-Kader.
 Modèle : SVM (PCA à 100 composantes) sur des features HOG + LBP + histogramme d'intensité.
 Outil pédagogique : il ne remplace pas l'avis d'un médecin.
